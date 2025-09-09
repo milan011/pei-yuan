@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../vue-antd-admin"
+		}
+	],
+	"settings": {
+		"editor.fontSize": 18
+	}
+}
